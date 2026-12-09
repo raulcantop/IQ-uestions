@@ -30,6 +30,10 @@ Un test (quiz) de preguntas de cultura general.
 | `QuizComponent` | Controla el test: formulario, preguntas, puntos y ranking |
 | `ResultComponent` | Muestra la puntuación final y el ranking |
 
+## Web publicada
+
+🌐 **https://iq-uestions.vercel.app**
+
 ## Cómo arrancarla
 
 ```bash
@@ -41,4 +45,4 @@ ng serve
 
 ## Captura de pantalla
 
-_(Añadir aquí la captura: guardarla como `captura.png` en la raíz y poner `![Captura](captura.png)`)_
+![Captura de la web](captura.webp)
