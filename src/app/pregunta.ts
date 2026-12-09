@@ -17,3 +17,10 @@ export const PREGUNTAS: Pregunta[] = [
   { id: 7, texto: '¿Cuántos lados tiene un hexágono?', respuestas: ['5', '6', '7', '8'], correcta: 1 },
   { id: 8, texto: '¿Qué idioma se habla en Brasil?', respuestas: ['Español', 'Portugués', 'Inglés', 'Francés'], correcta: 1 },
 ];
+
+// Interfaz para guardar cada partida en el ranking
+export interface Partida {
+  id: number;
+  nombre: string;
+  puntos: number;
+}

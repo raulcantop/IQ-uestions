@@ -1,9 +1,22 @@
 <div class="resultado">
-  <h2>Resultado final</h2>
+  <h2>Resultado de {{ nombre() }}</h2>
   <p class="nota">{{ puntos() }} / {{ total() }}</p>
   <p class="porcentaje">{{ porcentaje() }}% de aciertos</p>
   <p class="mensaje">{{ mensaje() }}</p>
 
   <!-- Al pulsar avisamos al padre con el output -->
   <button (click)="reiniciar.emit()">🔄 Volver a empezar</button>
+
+  <h3>🏅 Mejores partidas</h3>
+  <ol class="ranking">
+    <!-- Lista desde un array; track partida.id es la clave única -->
+    @for (partida of ranking(); track partida.id) {
+      <li>
+        <span>{{ partida.nombre }}</span>
+        <strong>{{ partida.puntos }} pts</strong>
+      </li>
+    } @empty {
+      <li>Todavía no hay partidas guardadas</li>
+    }
+  </ol>
 </div>

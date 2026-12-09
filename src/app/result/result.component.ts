@@ -1,6 +1,7 @@
 import { Component, computed, input, output } from '@angular/core';
+import { Partida } from '../pregunta';
 
-// ResultComponent: enseña la puntuación final
+// ResultComponent: enseña la puntuación final y el ranking
 @Component({
   selector: 'app-result',
   templateUrl: './result.component.html',
@@ -8,8 +9,10 @@ import { Component, computed, input, output } from '@angular/core';
 })
 export class ResultComponent {
   // Datos que le pasa QuizComponent
+  nombre = input('');
   puntos = input.required<number>();
   total = input.required<number>();
+  ranking = input<Partida[]>([]);
 
   // Evento para avisar al padre de que quiere volver a empezar
   reiniciar = output<void>();

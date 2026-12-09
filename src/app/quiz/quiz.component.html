@@ -1,11 +1,34 @@
 <div class="quiz">
-  <!-- Contenido condicional: si ha terminado sale el resultado, si no la pregunta -->
-  @if (terminado()) {
-    <app-result [puntos]="puntos()" [total]="preguntas.length" (reiniciar)="reiniciar()" />
+  <!-- Aviso si falla localStorage -->
+  @if (errorGuardar()) {
+    <p class="error">{{ errorGuardar() }}</p>
+  }
+
+  <!-- Contenido condicional: pantalla de inicio, test o resultado -->
+  @if (!empezado()) {
+    <!-- Formulario para poner el nombre antes de empezar -->
+    <form class="inicio" (ngSubmit)="empezar()">
+      <h2>¿Cómo te llamas?</h2>
+      <input type="text" name="nombre" placeholder="Tu nombre" [(ngModel)]="nombre" />
+
+      @if (errorNombre()) {
+        <p class="error">{{ errorNombre() }}</p>
+      }
+
+      <button type="submit">Empezar test</button>
+    </form>
+  } @else if (terminado()) {
+    <app-result
+      [nombre]="nombre"
+      [puntos]="puntos()"
+      [total]="preguntas.length"
+      [ranking]="ranking()"
+      (reiniciar)="reiniciar()"
+    />
   } @else {
     <!-- Contador de pregunta y puntos -->
     <div class="marcador">
-      <span>Pregunta {{ indice() + 1 }} de {{ preguntas.length }}</span>
+      <span>{{ nombre }} · Pregunta {{ indice() + 1 }} de {{ preguntas.length }}</span>
       <span>Puntos: {{ puntos() }}</span>
     </div>
 
