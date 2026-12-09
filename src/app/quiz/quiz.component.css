@@ -1,1 +1,42 @@
 /* Estilos del test */
+.marcador {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+  font-weight: bold;
+  color: var(--gris);
+}
+
+.siguiente {
+  display: block;
+  margin: 20px 0 0 auto;
+}
+
+/* Pantalla de inicio con el formulario */
+.inicio {
+  background-color: white;
+  border-radius: 16px;
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.inicio input {
+  width: 100%;
+  max-width: 300px;
+  padding: 12px;
+  font-size: 1rem;
+  border: 2px solid #dde1ea;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.inicio input:focus {
+  outline: none;
+  border-color: var(--naranja);
+}
+
+.inicio button {
+  display: block;
+  margin: 0 auto;
+}

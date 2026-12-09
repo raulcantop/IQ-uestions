@@ -1,2 +1,48 @@
-/* Estilos globales (se completan más adelante) */
-body { font-family: Arial, sans-serif; margin: 0; }
+/* ===== Estilos globales del test ===== */
+
+/* Colores de la web */
+:root {
+  --fondo: #fff8ec;
+  --naranja: #f08a24;
+  --azul-oscuro: #1e2a4a;
+  --verde: #2e9e5b;
+  --rojo: #d64545;
+  --gris: #6c7285;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Trebuchet MS', Arial, sans-serif;
+  background-color: var(--fondo);
+  color: var(--azul-oscuro);
+}
+
+main {
+  max-width: 700px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  background-color: var(--naranja);
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover:not(:disabled) {
+  opacity: 0.85;
+}
+
+.error {
+  color: var(--rojo);
+  text-align: center;
+}

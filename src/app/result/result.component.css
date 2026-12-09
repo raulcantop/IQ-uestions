@@ -1,1 +1,41 @@
 /* Estilos del resultado */
+.resultado {
+  background-color: white;
+  border-radius: 16px;
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.nota {
+  font-size: 3rem;
+  font-weight: bold;
+  color: var(--naranja);
+  margin: 10px 0;
+}
+
+.porcentaje {
+  color: var(--gris);
+}
+
+.mensaje {
+  font-size: 1.2rem;
+}
+
+/* Ranking de mejores partidas */
+.ranking {
+  text-align: left;
+  max-width: 350px;
+  margin: 0 auto;
+  padding-left: 20px;
+}
+
+.ranking li {
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.ranking li span {
+  display: inline-block;
+  width: 70%;
+}

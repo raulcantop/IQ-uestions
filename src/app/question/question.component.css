@@ -1,1 +1,50 @@
 /* Estilos de la pregunta */
+.pregunta {
+  background-color: white;
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+  margin-top: 0;
+}
+
+/* Las 4 respuestas en una cuadrícula de 2x2 */
+.respuestas {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.respuesta {
+  background-color: #eef0f6;
+  color: var(--azul-oscuro);
+  border: 2px solid transparent;
+}
+
+.respuesta:hover:not(:disabled) {
+  border-color: var(--naranja);
+}
+
+.respuesta:disabled {
+  cursor: default;
+}
+
+/* Colores al responder */
+.respuesta.correcta {
+  background-color: var(--verde);
+  color: white;
+}
+
+.respuesta.incorrecta {
+  background-color: var(--rojo);
+  color: white;
+}
+
+/* En móvil las respuestas van una debajo de otra */
+@media (max-width: 600px) {
+  .respuestas {
+    grid-template-columns: 1fr;
+  }
+}

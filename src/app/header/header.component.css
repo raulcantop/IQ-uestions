@@ -1,1 +1,18 @@
 /* Estilos de la cabecera */
+.header {
+  background-color: var(--azul-oscuro);
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+  border-bottom: 6px solid var(--naranja);
+}
+
+h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+p {
+  margin: 8px 0 0 0;
+  color: #f8c98f;
+}

@@ -1,59 +1,44 @@
-# AngularCantoPeno
+# 🧠 IQ-uestions - Test de conocimientos generales (Angular)
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.3.0.
+Web hecha con **Angular** para el trabajo por parejas de Desarrollo Web en Entorno Cliente.
 
-## Development server
+## Pareja
 
-To start a local development server, run:
+- Raúl Canto Peño
+- _(nombre del compañero/a)_
+
+## Tema
+
+Un test (quiz) de preguntas de cultura general.
+
+## Qué hace
+
+- Pide el nombre del jugador antes de empezar (es obligatorio, mínimo 2 letras).
+- Muestra las preguntas con cuatro posibles respuestas.
+- Al seleccionar una respuesta marca en verde la correcta y en rojo si has fallado.
+- Botón para pasar a la siguiente pregunta.
+- Calcula los puntos y muestra el resultado al terminar.
+- Guarda las 5 mejores partidas en `localStorage` (ranking).
+- Botón para volver a empezar.
+
+## Componentes
+
+| Componente | Qué hace |
+| --- | --- |
+| `HeaderComponent` | Título de la web |
+| `QuestionComponent` | Muestra la pregunta y sus respuestas |
+| `QuizComponent` | Controla el test: formulario, preguntas, puntos y ranking |
+| `ResultComponent` | Muestra la puntuación final y el ranking |
+
+## Cómo arrancarla
 
 ```bash
+npm install
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+(o `npm start`) y abrir http://localhost:4200
 
-## Code scaffolding
+## Captura de pantalla
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+_(Añadir aquí la captura: guardarla como `captura.png` en la raíz y poner `![Captura](captura.png)`)_
