@@ -1,0 +1,9 @@
+<div class="resultado">
+  <h2>Resultado final</h2>
+  <p class="nota">{{ puntos() }} / {{ total() }}</p>
+  <p class="porcentaje">{{ porcentaje() }}% de aciertos</p>
+  <p class="mensaje">{{ mensaje() }}</p>
+
+  <!-- Al pulsar avisamos al padre con el output -->
+  <button (click)="reiniciar.emit()">🔄 Volver a empezar</button>
+</div>
