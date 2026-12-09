@@ -4,8 +4,8 @@ Web hecha con **Angular** para el trabajo por parejas de Desarrollo Web en Entor
 
 ## Pareja
 
-- Raúl Canto Peño
-- _(nombre del compañero/a)_
+- Raúl Canto Peno
+- Antonio Jesús Cejudo Valero
 
 ## Tema
 
