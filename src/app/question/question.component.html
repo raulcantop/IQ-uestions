@@ -1,0 +1,18 @@
+<div class="pregunta">
+  <h2>{{ pregunta().texto }}</h2>
+
+  <div class="respuestas">
+    <!-- @for recorre el array de respuestas; track $index hace de clave única -->
+    @for (respuesta of pregunta().respuestas; track $index) {
+      <button
+        class="respuesta"
+        [class.correcta]="elegida() !== null && $index === pregunta().correcta"
+        [class.incorrecta]="elegida() === $index && $index !== pregunta().correcta"
+        [disabled]="elegida() !== null"
+        (click)="elegir($index)"
+      >
+        {{ respuesta }}
+      </button>
+    }
+  </div>
+</div>

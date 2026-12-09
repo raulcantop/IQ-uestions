@@ -1,0 +1,19 @@
+<div class="quiz">
+  <!-- Contador de pregunta y puntos -->
+  <div class="marcador">
+    <span>Pregunta {{ indice() + 1 }} de {{ preguntas.length }}</span>
+    <span>Puntos: {{ puntos() }}</span>
+  </div>
+
+  <!-- Le pasamos la pregunta al hijo con [ ] y escuchamos su evento con ( ) -->
+  <app-question
+    [pregunta]="preguntas[indice()]"
+    [elegida]="elegida()"
+    (responder)="alResponder($event)"
+  />
+
+  <!-- El botón "Siguiente" solo aparece cuando ya ha respondido -->
+  @if (elegida() !== null) {
+    <button class="siguiente" (click)="siguiente()">Siguiente ➜</button>
+  }
+</div>
